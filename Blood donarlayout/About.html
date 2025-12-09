@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+    .navbar-container{
+   background: rgb(202, 6, 6);;
+   height:20%;
+   width:100%;
+   display:flex;
+}
+.nav-items{
+    display:flex;
+    gap:30px;
+    font-size:30px;
+    padding:10px;
+    margin:10px;
+    text-align: center;
+    justify-content: center;align-items: center;
+}
+.nav-items a{
+    font-size:30px;
+    color:white;
+}
+.section-donateblood{
+    background: rgb(45, 45, 57);
+    height:100vh;
+    width:100%;
+   }
+  .section-donateblood-heading{
+    font-size: xx-large;
+    color:white;
+    font-weight: bold;
+    padding:40px;
+    margin:40px;
+    border-bottom:1px solid white;
+    
+  } 
+  .section-donate-card{
+    border:2px solid white;
+    border-radius: 5px;
+    padding:10px;
+    margin:40px;
+  }
+  .bulleted{
+    list-style:"#";
+    color:white;
+    font-size:30px;
+    line-height:2;
+}
+.button-row{
+    display: flex;
+    gap:15px;
+    margin-top:6px;
+}
+.section-donate-btn{
+    border-radius: 10px;
+    display:inline-flex;
+    font-size: xx-large;
+    background: rgb(202, 6, 6);;
+    color:white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding:30px;
+    margin:30px;
+}
+.section-donate-blood1{
+    background:green;
+    height:100vh;
+    width:100%;
+   }
+  .section-donateblood-heading1{
+    font-size: xx-large;
+    color:white;
+    font-weight: bold;
+    padding:40px;
+    margin:40px;
+    border-bottom:1px solid white;
+    
+  } 
+  .section-donate-card1{
+    border:2px solid white;
+    border-radius: 5px;
+    padding:10px;
+    margin:40px;
+  }
+  .bulleted1{
+    list-style:"#";
+    color:white;
+    font-size:30px;
+    line-height:2;
+}
+.button-row1{
+    display: flex;
+    gap:15px;
+    margin-top:6px;
+}
+.section-donate-btn1{
+    border-radius: 10px;
+    display:inline-flex;
+    font-size: xx-large;
+    background: rgb(202, 6, 6);;
+    color:white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding:30px;
+    margin:30px;
+}
+.section-donateblood-headings{
+    font-size: xx-large;
+    color:white;
+}
+.section-donate-blood2{
+    background:maroon;
+    height:100vh;
+    width:100%;
+   }
+  .section-donateblood-heading2{
+    font-size: xx-large;
+    color:white;
+    font-weight: bold;
+    padding:40px;
+    margin:40px;
+    border-bottom:1px solid white;
+    
+  } 
+  .section-donate-card2{
+    border:2px solid white;
+    border-radius: 5px;
+    padding:10px;
+    margin:40px;
+  }
+  .bulleted2{
+    list-style:"#";
+    color:white;
+    font-size:30px;
+    line-height:2;
+}
+.button-row2{
+    display: flex;
+    gap:15px;
+    margin-top:6px;
+}
+.section-donate-btn2{
+    border-radius: 10px;
+    display:inline-flex;
+    font-size: xx-large;
+    background: rgb(202, 6, 6);;
+    color:white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding:30px;
+    margin:30px;
+}
+.section-donateblood-headings1{
+    font-size: xx-large;
+    color:white;
+}
+.footer{
+    background: rgb(202, 6, 6);;
+    padding:25px 0;
+    margin: 20px;
+}
+.footer-container{
+    background-color: rgb(202, 6, 6);;
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    margin:auto;
+}
+.footer-card{
+    font-size: xx-large;
+    padding:20px;
+    margin:20px;
+    width:100vw;
+}
+.copy{
+    text-align: center;
+    margin-top: 1px;
+    font-size: 28px;
+    background-color:rgb(202, 6, 6);;
+    width:100%;
+    padding:10px;
+    color:white;
+}
+
+.footer-heading{
+    font-size: xx-large;
+    padding:10px;
+    margin:10px;
+    color:white;
+}
+.footer-para{
+    font-size: 30px;
+    color:white;
+}
+.icon{
+    width:30px;
+}
+.icons{
+    width:50px;
+    padding:10px;
+    margin:10px;
+}
+    </style>
+</head>
+<body>
+    <div class="navbar-container">
+    <img src="image/logo_bld.png" alt="logo">
+<div class="nav-items">
+    <a href="donationpage.html">Home</a>
+    <a href="About.html">About Us</a>
+    <a href="lookingfor blood.html">Looking for Blood</a>
+    <a href="#">Organ Donation</a>
+    <a href="contactus.html">Contact Us</a>
+    <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      </form>
+</div>
+</div>
+<section class="section-donateblood">
+    <h1 class="section-donateblood-heading">Why Donate Blood</h1>
+<div class="section-donate-card">
+    <ul class="bulleted">
+        <li>The Most Precious Gift!That One Can Give To Another Person Is Gift Of The I.E.Blood.It Is The Essence Of Life </li>
+        <li>Your Blood Saves More Than One Life When It Is Seperated Into Its Components(Red Blood Cells,Plasama Etc.)</li>
+        <li>Blood Is Needed Regulary For Patients With Diseases Such As Thalassemia And Hemophilia,And Also For The Treatment Of
+            Injuries After An Accident,Major Surgeries,Anemia Etc.</li>
+            <li>It Improves Your Health</li>
+        </ul>
+</div>
+<div class="button-row">
+    <button class="section-donate-btn">
+    <img src="image/blooddropleticon.jpeg" alt="blooddrop" width="20" height="20" margin="2">Donate Now</button>
+    <a href="donorlogin.html">
+    <button class="section-donate-btn">
+        <img src="image/personicon.png" alt="personicon" width="20" heigth="20" margin="2">Register Now
+    </button></a>
+</div>
+</section>
+
+<section class="section-donate-blood1">
+    <h1 class="section-donateblood-heading1">Benifits Of Donating Blood</h1>
+<div class="section-donate-card1">
+    <ul class="bulleted1">
+        <h2 class="section-donateblood-headings">Less Likely To Suffer Disea</h2>
+        <li>Did You Know That PeopleWho Donate Blood Are 88% Less likely To Suffer A Heart Attack And 33% Less Likely To Acquire Any 
+            Type Of Cardiovascular Disease.
+        </li>
+        <li>When You Donate Blood,It Rmoves 225To 250 Milligrams Of Iron From Your Blood, Hence Reducing The Risk Of Heart
+            Disease.
+        </li>
+        <li>Blood Center Performs Numerous Tests On The Demond Blood.Therefore Regular Blood Donation Helps In Sheilding You Form 
+            Serious Diseases.
+        </li>
+        </ul>
+</div>
+<div class="button-row1">
+    <button class="section-donate-btn1">
+    <img src="image/blooddropleticon.jpeg" alt="blooddrop" width="20" height="20" margin="2"alt="blooddroplet">Donate Now</button>
+    <a href="donorlogin.html">
+    <button class="section-donate-btn">
+        <img src="image/personicon.png"alt="personicon" width="20" heigth="20" margin="2" alt="person1icon">Register Now
+    </button></a>
+</div>
+</section>
+<section class="section-donate-blood2">
+    <h1 class="section-donateblood-heading2">Before You Donate</h1>
+<div class="section-donate-card2">
+    <ul  class="bulleted2">
+        <li>Donating Blood Is A Safe,Simple,And Rewarding Experience That Usually takes 30 Miniutes.
+        </li>
+        <li>To Donate Blood,Find A Blood Bank Near You Using ERaktKosh Nearby Blood Bank Search.
+        </li>
+        <li>If You Have Any Particular Health Concerns Then Inform the Blood Bank At The TimeOf Blood Donation.
+        </li>
+        </ul>
+</div>
+<div class="button-row1">
+    <button class="section-donate-btn1">
+    <img src="image/blooddropleticon.jpeg" alt="blooddrop" width="20" height="20" margin="2">Donate Now</button>
+    <a href="donorlogin.html">
+    <button class="section-donate-btn">
+        <img src="image/personicon.png" alt="personicon" width="20" heigth="20" margin="2">Register Now
+    </button></a>
+</div>
+</section>
+ <div class="footer-container" >
+        <div class="footer-card">
+            <h2 class="footer-heading">Quick Links</h2>
+            <p class="footer-para">Home</p>
+            <p class="footer-para">About</p>
+            <p class="footer-para">Looking for Blood</p>
+            <p class="footer-para">Blood avaliability</p>
+            <p class="footer-para">Blood Bank Directory</p>
+        </div>
+        <div class="footer-card">
+            <h2 class="footer-heading">Services</h2>
+            <p class="footer-para">Want to Donate Blood</p>
+            <p class="footer-para">Blood Donation Camps</p>
+            <p class="footer-para">Donor Login </p>
+            <p class="footer-para">About Blood Donation</p>
+            <p class="footer-para">Register VBD Camp</p>
+        </div>
+        <div class="footer-card">
+            <h2 class="footer-heading">Other Links</h2>
+            <p class="footer-para">Blood Bank Login</p>
+            <p class="footer-para">Add Your Blood Bank</p>
+
+        </div>
+        <div class="footer-card"> 
+            <h2 class="footer-heading">Contact Info</h2>
+            <p class="footer-para">
+            <img src="image/locationicon.png" alt="location" class="icon">
+            8-2-686/DR/9,Banjara Hills ,Hyderabad,Telangana</p>
+            <p class="footer-para">
+                <img src="image/phoneicon.png" alt="person" class="icon">+91-8690110011</p>
+            <p class="footer-para">
+                <img src="image/emaillogo.png"alt="email" class="icon">
+                bookingorgans@gmail.com</p>
+        </div>
+        </div>
+
+        <p class="copy">@copy:2008-2025 Organs booking service.All Rights Reserved
+            <img src="image/instaicon.png" alt="insta" class="icons">
+            <img src="image/twittericon.png"alt="twit" class="icons">
+            <img src="image/twitter1icon.png"alt="twitter" class="icons">
+             <img src="image/facebookicon.png"alt="fb" class="icons">
+        </p>
+        
+     </footer>
+</body>
+</html>
